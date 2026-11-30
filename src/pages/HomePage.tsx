@@ -96,7 +96,7 @@ export default function HomePage() {
           id="hero"
           className="relative z-10 scroll-mt-[80px] max-w-[1120px] mx-auto px-page-margin pt-10 pb-10 md:pt-16 md:pb-14"
         >
-          <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_0.7fr] gap-10 lg:gap-gutter-2xl items-center">
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_240px] gap-10 md:gap-10 lg:gap-12 items-center">
             <div>
               <p className="font-label text-label-mono uppercase text-accent mb-5 md:mb-6">
                 {PROFILE.eyebrow}
