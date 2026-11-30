@@ -102,7 +102,7 @@ export default function HomePage() {
                 {PROFILE.eyebrow}
               </p>
               <h1 className="sr-only">{PROFILE.headline}</h1>
-              <div className="w-full h-[88px] sm:h-[104px] md:h-[120px] relative mb-4 md:mb-5">
+              <div className="-ml-[5.26%] w-[105.26%] h-[84px] sm:h-[96px] md:h-[108px] relative mb-4 md:mb-5">
                 <TechText
                   text={PROFILE.headline}
                   fontWeight={600}
@@ -132,7 +132,7 @@ export default function HomePage() {
                   sweep
                 />
               </div>
-              <p className="font-body text-body md:text-body-lg text-muted-foreground max-w-[600px] mb-7 md:mb-8 text-pretty">
+              <p className="font-body text-body md:text-body-lg text-muted-foreground mb-7 md:mb-8 text-pretty">
                 {PROFILE.intro}
               </p>
 
@@ -166,24 +166,22 @@ export default function HomePage() {
             </div>
 
             {/* Right column: Serif "S" monogram that dodges the cursor */}
-            <div className="hidden lg:flex justify-end">
+            <div className="hidden md:flex justify-end">
               <div
-                className="relative w-[300px] h-[360px] border border-border rounded-xl bg-card/40"
+                className="relative w-full max-w-[240px] h-[290px] border border-border rounded-xl bg-card/40"
                 aria-hidden="true"
               >
-                <div className="absolute inset-5 border border-border rounded-lg pointer-events-none" />
-                <DodgeField
-                  className="absolute inset-0"
-                  fieldHeight={360}
-                  patience={3}
-                >
-                  <div className="w-[180px] h-[180px] rounded-full border border-border flex items-center justify-center bg-background">
-                    <span className="font-hero text-[96px] leading-none text-foreground select-none">
-                      S
-                    </span>
-                  </div>
-                </DodgeField>
-                <span className="absolute bottom-8 left-0 right-0 text-center font-label text-label-mono uppercase text-muted-foreground pointer-events-none">
+                <div className="absolute inset-4 border border-border rounded-lg pointer-events-none" />
+                <div className="absolute inset-0">
+                  <DodgeField fieldHeight={290} patience={3}>
+                    <div className="w-[140px] h-[140px] rounded-full border border-border flex items-center justify-center bg-background">
+                      <span className="font-hero text-[76px] leading-none text-foreground select-none">
+                        S
+                      </span>
+                    </div>
+                  </DodgeField>
+                </div>
+                <span className="absolute bottom-6 left-0 right-0 text-center font-label text-label-mono uppercase text-muted-foreground pointer-events-none">
                   SHANNON · 2026
                 </span>
               </div>
